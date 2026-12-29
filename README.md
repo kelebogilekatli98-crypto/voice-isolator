@@ -1,3 +1,4 @@
+nvidia/simready-assetshttps://www.modelscope.cn
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/assets/inworld-logo-white.svg">
